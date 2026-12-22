@@ -1,5 +1,6 @@
 ---
 title: "Friends Massages "
+description: "Farewell messages from friends and colleagues when I left Microsoft."
 date: 2022-12-22
 draft: false
 hidemeta: true

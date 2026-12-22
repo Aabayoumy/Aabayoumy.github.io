@@ -1,6 +1,6 @@
 disabled = false
-languageCode = "en"
-languageName = "English"
+locale = "en"
+label = "English"
 weight = 1
 title = "✨ Bayoumy blog"
 
@@ -11,8 +11,8 @@ title = "✨ Bayoumy blog"
   rtl = false
   dateFormat = "2 January 2006"
   # logo = "computer.png"
-  description = "My Blogs about me & Active Directory"
-  copyright = "2022 ©️ abayoumy@outlook.com"
+  description = "Identity security blog by Ahmed Bayoumy: hardening Active Directory, PKI, LAPS, Group Policy and secure remote administration, with hands-on labs and real-world incident lessons."
+  copyright = "© 2022–2026 Ahmed Bayoumy · abayoumy@outlook.com"
 
   # secondaryLogo = "img/secondary-logo.png"
   # description = "My awesome website"
@@ -24,7 +24,7 @@ title = "✨ Bayoumy blog"
   image = "https://avatars.githubusercontent.com/u/21128234?v=4"
   imageQuality = 96
 headline = "Husband, Father & Administrator!"
-  bio = "Security Consultant, Experienced System/Network Administrator, Windows & Linux"
+  bio = "Senior Security Consultant focused on identity security: Active Directory assessment & hardening, Microsoft Defender for Identity, PKI and secure Windows administration."
   links = [
   { email = "mailto:abayoumy@outlook.com" },
 #     { link = "https://link-to-some-website.com/" },

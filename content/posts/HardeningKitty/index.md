@@ -1,5 +1,6 @@
 ---
 title: 'HardeningKitty'
+description: "HardeningKitty audits and hardens Windows systems against security baselines; how to import and run it to find weak settings."
 date: 2024-02-14
 draft: false
 tags: ["Active Directory", "Security Hardening","Links"]

@@ -1,5 +1,6 @@
 +++
 title = "Secure RDP with Group Policy and a Custom Certificate Template"
+description = "Harden Remote Desktop with a custom certificate template from your enterprise CA and Group Policy to enforce TLS and Network Level Authentication across the domain."
 date = 2025-07-14T12:35:03+03:00
 draft = true
 author = "Ahmed Bayoumy"

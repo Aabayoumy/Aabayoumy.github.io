@@ -4,7 +4,7 @@ date: 2022-11-11T14:44:51+02:00
 draft: false
 menu: footer
 hidemeta: false
-# description: "Desc Text."
+description: "Ahmed Bayoumy: Senior Security Consultant with 20+ years in Windows infrastructure, focused on Active Directory security assessment, hardening and Microsoft Defender for Identity."
 tags: ["me"]
 ---
 

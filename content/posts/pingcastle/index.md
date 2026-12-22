@@ -1,5 +1,6 @@
 ---
 title: 'PingCastle'
+description: "PingCastle is a free Active Directory security assessment tool that scores your domain's risk and builds a prioritized list of identity issues to fix."
 date: 2024-02-13
 draft: false
 tags: ["Active Directory", "Security Hardening","Links"]

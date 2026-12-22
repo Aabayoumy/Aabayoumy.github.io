@@ -32,7 +32,7 @@ Save the script in sysvol Netlogon folder , in my domain `\\abayoumy.local\NETLO
 
 ## Create GPO
 
-Create new GPO or add this settings to same LAPS GPO [My LAPS GP Report](LAPS.html)
+Create new GPO or add this settings to same LAPS GPO [My LAPS GP Report](/files/LAPS-GPO-Report.html)
 
 Computer Configuration > Preferences > Control Panel Settings > Scheduled Tasks
 Right click and select Immediate Task (At least Windows 7) (Name: ladmin)
