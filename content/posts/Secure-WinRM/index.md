@@ -1,5 +1,6 @@
 +++
 title = "Secure WinRM with Group Policy and a Custom Certificate Template"
+description = "Move WinRM from HTTP to HTTPS by issuing certificates from a custom AD CS template and deploying listeners and settings with Group Policy."
 date = 2025-07-13T12:35:03+03:00
 draft = false
 author = "Ahmed Bayoumy"
